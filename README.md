@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Joel
 
-<!--
-**NUMBERLINE101/NUMBERLINE101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Digital Forensics & Cybersecurity Practitioner
 
-Here are some ideas to get you started:
+I'm passionate about understanding how systems work, identifying security weaknesses, investigating digital evidence, and developing practical security solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Areas of Interest
+
+- Offensive Security & Penetration Testing
+- Digital Forensics & Incident Investigation
+- Network Security & Traffic Analysis
+- Linux & Windows Administration
+- Open Source Intelligence (OSINT)
+- Security Research and Automation
+
+Technical Interests
+
+- **Operating Systems:** Kali Linux, Linux, Windows, Mac
+- **Networking:** TCP/IP, Network Analysis, Wireshark
+- **Security:** Vulnerability Assessment, Enumeration, Digital Investigations
+- **Programming and Scripting:** C++, PHP, Bash, JavaScript, Java
+- **Tools:** Nmap, Wireshark, Git, Linux command-line utilities
+
+## 📂 Featured Projects
+
+- [Personal Portfolio](https://github.com/NUMBERLINE101/Personal-Portfolio)
+- [Decimal-Binary Converter](https://github.com/NUMBERLINE101/decimal-binary-converter)
+
+## 🎯 Current Focus
+
+Building practical cybersecurity skills through hands-on labs, technical research, digital forensic investigations, and security projects.
+
+I believe in continuous learning, practical experimentation, and documenting knowledge to make it useful to others.
+
+- GitHub: [@NUMBERLINE101](https://github.com/NUMBERLINE101)
+
+---
+
+*Learn. Investigate. Secure. Document.*
